@@ -1,0 +1,64 @@
+{
+  "title": "Mic Test Contact – Support and Feedback",
+  "description": "Contact Mic Test about an unexpected microphone test result, a missing feature, privacy requests, or feedback through the site's working message form.",
+  "h1": "Contact Mic Test",
+  "heroText": "Use the message form on this page to reach the person who runs Mic Test. Describe what you were trying to check and what happened, and include the details that let someone review your message without guessing. Microphone audio used by the test is not sent to the owner for inspection.",
+  "ctas": [
+    {
+      "label": "Run another microphone test",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "The clearest messages describe one problem or request and give the context needed to understand it. For a result that looks wrong, a short support report is more useful than a screenshot of a meter alone.",
+      "items": [
+        {
+          "title": "An unexpected test result",
+          "body": "State the input device you selected, your browser and operating system, what the live meter did, which grade appeared, and what result you expected instead."
+        },
+        {
+          "title": "A feature you wish it had",
+          "body": "Explain the task you are trying to finish before a call or recording, what the current tool leaves out for that task, and why the change would help."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Name the request clearly and, if it concerns an earlier form message, give its approximate date and subject so the owner can find the relevant record. Read the [privacy policy](/privacy/) first for what data exists."
+        }
+      ]
+    },
+    {
+      "id": "after-you-send",
+      "title": "What happens to your message",
+      "body": "Messages submitted here go through Mic Test's own contact form to an independent site run by its owner. The owner reviews submissions to understand and, where possible, answer the issue you raise.",
+      "items": [
+        {
+          "title": "Help the owner reply",
+          "body": "Include a reply address in the form if you want a direct response, and avoid putting passwords, payment details, or private conversations in your message."
+        },
+        {
+          "title": "Response expectations",
+          "body": "Messages are reviewed by the site owner rather than a large support desk, and no fixed reply time is promised. Clear technical details reduce follow-up questions."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help-with",
+      "title": "What Mic Test cannot fix for you",
+      "body": "Some faults sit outside a browser microphone check. Knowing where they belong can save you a wait.",
+      "items": [
+        {
+          "title": "Damaged or incompatible hardware",
+          "body": "Mic Test cannot repair a faulty microphone, replace cables, or confirm warranty coverage; contact the device manufacturer or retailer for hardware service."
+        },
+        {
+          "title": "Managed or third-party systems",
+          "body": "Your employer's IT administrator controls restricted work and school devices, while a meeting provider handles outages inside its own calling service. Read the [terms of use](/terms/) for service boundaries or return to the [microphone test](/)."
+        }
+      ]
+    }
+  ]
+}

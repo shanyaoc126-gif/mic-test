@@ -1,0 +1,16 @@
+{
+  "name": "Mic Test",
+  "short_name": "Mic Test",
+  "description": "Run a free mic test in your browser. Check your input level, hear your voice back, and get a clear verdict with a fix for quiet, clipped, or blocked microphones.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f6faf9",
+  "theme_color": "#f6faf9",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

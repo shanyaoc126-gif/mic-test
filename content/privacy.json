@@ -1,0 +1,70 @@
+{
+  "title": "Mic Test Privacy Policy",
+  "description": "Read how Mic Test handles microphone audio, contact form messages, browser storage, retention, and your privacy choices on an independent, browser-based tool.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what data Mic Test handles when you run a microphone test or send a message, why that data is used, and the choices available to you. Mic Test is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data-categories",
+      "title": "Data categories and purpose",
+      "body": "The site handles two kinds of visitor-provided data, each for a specific purpose. It does not ask you to create an account or make a payment.",
+      "items": [
+        {
+          "title": "Microphone input and test readings",
+          "body": "When you run a test, your selected device supplies audio from which live level readings, a short sample, and a signal grade are produced. The purpose is solely to carry out the microphone check you requested, on the legal basis of performing that requested service."
+        },
+        {
+          "title": "Contact form submissions",
+          "body": "If you write to the site, the message text and any details or reply address you enter are used to review, respond to, and manage your request. This is handled at your request so the owner can address what you sent."
+        }
+      ]
+    },
+    {
+      "id": "processors-and-retention",
+      "title": "Processors and retention",
+      "body": "Your own browser is the processor that handles microphone audio for the test. Microphone audio is used only for your test request and is not kept by Mic Test afterward.",
+      "items": [
+        {
+          "title": "No server-side grading",
+          "body": "The site's backend does not receive your microphone sample to produce the grade, and you do not need to upload a recording from your device."
+        },
+        {
+          "title": "Retention of messages",
+          "body": "Contact form submissions are delivered to the site owner's message system and kept while reviewing and handling your request and any follow-up. You can ask for a message record to be deleted by writing again through the [contact form](/contact/)."
+        }
+      ]
+    },
+    {
+      "id": "cookies-and-consent",
+      "title": "Cookies and consent",
+      "body": "Mic Test does not use advertising or tracking cookies and does not set non-essential cookies that require consent. Its cookie practice is limited to what the page needs to work.",
+      "items": [
+        {
+          "title": "Withdrawing or clearing cookies",
+          "body": "You can clear this site's cookies in your browser settings at any time. Full categories and withdrawal details are in the [cookie policy](/cookies/)."
+        }
+      ]
+    },
+    {
+      "id": "rights-and-choices",
+      "title": "Your rights and choices",
+      "body": "Depending on where you live, privacy law may give you rights to access, correct, or delete personal data held about you, and to object to or restrict certain handling.",
+      "items": [
+        {
+          "title": "Exercise a privacy right",
+          "body": "Send the request through the site's contact page and state whether you want a copy, correction, or deletion of your contact message data. You can also revoke microphone permission in your browser at any time, which stops future browser capture without affecting the site's ability to function as a normal page."
+        },
+        {
+          "title": "Related terms",
+          "body": "Use of the tool is also governed by the [terms of use](/terms/), including its boundaries on reliability and responsibility."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ]
+}

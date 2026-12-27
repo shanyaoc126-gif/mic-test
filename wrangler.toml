@@ -1,0 +1,35 @@
+name = "mic-test-site"
+main = "worker.mjs"
+compatibility_date = "2024-11-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[env.preview]
+name = "mic-test-preview"
+
+[env.preview.vars]
+SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "5e50fbfb-e12b-4d3a-a635-7d0c58b6964d"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "mic-test-db-preview"
+database_id = "76b3bd74-7e5e-47c8-97e9-ebe33efacc6f"
+
+[env.production]
+name = "mic-test-production"
+
+[env.production.vars]
+SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "5e50fbfb-e12b-4d3a-a635-7d0c58b6964d"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "mic-test-db"
+database_id = "5a0a8184-8214-4f87-af4b-07010885bc14"

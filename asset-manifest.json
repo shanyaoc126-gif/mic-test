@@ -1,0 +1,9 @@
+{
+  "available": [
+    "/images/entities/verdict-working.svg",
+    "/images/entities/verdict-too-quiet.svg",
+    "/images/entities/verdict-clipping.svg",
+    "/images/entities/verdict-no-signal.svg"
+  ],
+  "missing": []
+}

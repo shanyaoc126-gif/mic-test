@@ -1,0 +1,261 @@
+{
+  "title": "Mic Test – Free Online Microphone Test",
+  "description": "Run a free mic test in your browser. Pick your microphone, check live input level, hear playback, and get a clear verdict with the next fix.",
+  "h1": "Mic Test, Microphone Test – Free Online Check",
+  "heroText": "This free mic test checks whether your microphone works before a meeting, interview, or recording session. Choose an input device, speak at your normal volume, watch the live level meter, and listen to a short playback to get a clear grade and a practical next step. There is no account to create, no download, and no payment.",
+  "ctas": [
+    {
+      "label": "Run the mic test",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a microphone problem",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-test",
+      "title": "How to run the test",
+      "body": "A reliable mic test works best when you keep your speaking position and voice volume steady from the live meter through playback.",
+      "steps": [
+        {
+          "title": "Allow microphone access",
+          "body": "Approve the browser's microphone request so the page can receive sound. If the prompt does not appear, check whether microphone access was previously blocked for this site."
+        },
+        {
+          "title": "Choose the right input device",
+          "body": "Select the microphone you plan to use, such as a USB microphone, headset microphone, or laptop's built-in input device, rather than leaving a disconnected device selected."
+        },
+        {
+          "title": "Speak at your normal call volume",
+          "body": "Talk naturally from your usual distance and watch the live dB meter respond to softer and louder phrases. Avoid tapping or blowing directly into the microphone."
+        },
+        {
+          "title": "Record and check playback",
+          "body": "Capture the short sample and listen to its playback through headphones or speakers. Compare the sound of your recorded voice with the grade shown afterward."
+        }
+      ]
+    },
+    {
+      "id": "verdicts-and-levels",
+      "title": "Verdicts and dB levels",
+      "body": "Decibels (dB) describe signal level, and browser audio is built from amplitude measurements that software can make louder or quieter, as this [browser audio processing guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) explains. Mic Test uses changes in input level, your recorded sample, and its playback sound to grade the signal from your microphone test.",
+      "table": {
+        "caption": "What each microphone test verdict means and what to try next",
+        "columns": [
+          "Verdict",
+          "What it means",
+          "What to try next"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Working",
+              "Your voice moves the meter clearly, and playback sounds intelligible without harsh distortion.",
+              "Keep this input device selected and stay at the same speaking distance for your call."
+            ],
+            "status": "working",
+            "recordKey": "verdict-working",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
+          },
+          {
+            "cells": [
+              "Too quiet",
+              "A signal is captured, but your voice produces weak movement or sounds faint when you listen back.",
+              "Move closer to the microphone and check input volume in your operating system's sound settings."
+            ],
+            "status": "working",
+            "recordKey": "verdict-too-quiet",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
+          },
+          {
+            "cells": [
+              "Clipping",
+              "The signal is driven too hard, so louder syllables sound crackly, harsh, or flattened in the sample.",
+              "Step back slightly and reduce microphone gain or input level in system sound settings before retesting."
+            ],
+            "status": "working",
+            "recordKey": "verdict-clipping",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
+          },
+          {
+            "cells": [
+              "No signal",
+              "The captured level stays flat during speech, leaving no usable voice in the recorded sample.",
+              "Reselect the input device and confirm the browser is allowed to capture audio from it."
+            ],
+            "status": "working",
+            "recordKey": "verdict-no-signal",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
+          }
+        ]
+      }
+    },
+    {
+      "id": "privacy-and-device-limits",
+      "title": "Privacy and device limits",
+      "body": "This mic test processes audio locally in your own browser on your own device. Microphone audio is used only for your test request and is not kept by Mic Test afterward.",
+      "items": [
+        {
+          "title": "Permission stays under your control",
+          "body": "Browsers require permission before opening an audio input and show an indicator while it is active, according to the [browser microphone permission reference](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia). Revoke site access when you finish."
+        },
+        {
+          "title": "Browser processing shapes sound",
+          "body": "Capture can apply echo cancellation and related filtering, as the [echo-cancellation reference](https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackConstraints/echoCancellation) describes. The grade reflects the stream your browser receives, not an unprocessed studio feed."
+        },
+        {
+          "title": "Related policies",
+          "body": "The [privacy policy](/privacy/) explains data handling and retention, while the [cookie policy](/cookies/) covers cookies and browser storage on Mic Test."
+        }
+      ]
+    },
+    {
+      "id": "setup-checks",
+      "title": "Check the physical setup",
+      "body": "Connection faults, hardware switches, desk vibration, and device policies sit outside what a browser page can change. If a specific failure persists after your mic test and you believe the result misread your setup, [contact Mic Test support](/contact/).",
+      "items": [
+        {
+          "title": "Connection and power",
+          "body": "Confirm USB cables, wireless receivers, and headset power before testing. If you reconnect hardware after the page opens, check the input list again for the newly available microphone."
+        },
+        {
+          "title": "Hardware mute switches",
+          "body": "Look for a mute button on the microphone body, headset earcup, or cable and check its indicator light. A hardware mute blocks sound before software volume settings apply."
+        },
+        {
+          "title": "Placement and handling noise",
+          "body": "Rest a desktop microphone on a stable stand and speak across its front. Desk knocks and keyboard vibration can travel through a stand as low, thudding sound."
+        },
+        {
+          "title": "Work or school restrictions",
+          "body": "Administrators can lock microphone settings on managed devices, as [Chrome microphone help](https://support.google.com/chrome/answer/2693767) notes. Ask your IT administrator instead of trying to bypass device policy."
+        }
+      ]
+    },
+    {
+      "id": "run-your-test",
+      "title": "Run a mic test before your next call",
+      "body": "Use the microphone test above once more after any change to confirm that your voice comes through cleanly."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does my microphone work here but not in my meeting app?",
+      "answer": "A meeting app can keep its own microphone source and its own in-call mute setting separate from your browser's choice. Open the app's audio settings, select the same device you just tested, and check that the app itself is not muted."
+    },
+    {
+      "question": "How do I turn microphone permission back on after blocking it?",
+      "answer": "Open your browser's site or lock icon settings and change microphone permission for this page from Block to Allow, then reload. If the browser still refuses access, check your operating system's privacy settings to make sure the browser itself may use the microphone."
+    },
+    {
+      "question": "Why do speakers create an echo when I listen to playback?",
+      "answer": "Loud speaker output can travel through the room back into an open microphone, creating a feedback loop during listening. Use headphones for playback or lower speaker volume and pause live capture while you listen to the sample."
+    },
+    {
+      "question": "Does this test certify room acoustics or background-noise ratings?",
+      "answer": "No. It grades the voice signal captured from your selected input and lets you hear the sample back. It does not certify room treatment, echo reflections, or a calibrated noise-floor rating; use a quiet room simply to make repeated voice checks easier to compare."
+    },
+    {
+      "question": "Can I compare two microphones with this mic test?",
+      "answer": "Yes. Open the “Compare two microphones” tab and record each microphone into slots A and B. You can watch level and peak while recording, use the two play buttons to hear each sample, and read the dB comparison and a clipping-aware plain comparison sentence."
+    },
+    {
+      "question": "Does a passing grade guarantee my microphone will work on every call?",
+      "answer": "No. A grade is a snapshot of the signal this browser captured during your check; hardware faults, app settings, and network conditions can still change later. Read the [terms of use](/terms/) for the site's full warranty boundary."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#mic-test",
+        "name": "Mic Test",
+        "url": "https://site.example/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free browser microphone test with input-device selection, a live dB level meter, sample playback, and a signal grade."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does my microphone work here but not in my meeting app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A meeting app can keep its own microphone source and its own in-call mute setting separate from your browser's choice. Open the app's audio settings, select the same device you just tested, and check that the app itself is not muted."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I turn microphone permission back on after blocking it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open your browser's site or lock icon settings and change microphone permission for this page from Block to Allow, then reload. If the browser still refuses access, check your operating system's privacy settings to make sure the browser itself may use the microphone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do speakers create an echo when I listen to playback?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Loud speaker output can travel through the room back into an open microphone, creating a feedback loop during listening. Use headphones for playback or lower speaker volume and pause live capture while you listen to the sample."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this test certify room acoustics or background-noise ratings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It grades the voice signal captured from your selected input and lets you hear the sample back. It does not certify room treatment, echo reflections, or a calibrated noise-floor rating; use a quiet room simply to make repeated voice checks easier to compare."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compare two microphones with this mic test?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Open the “Compare two microphones” tab and record each microphone into slots A and B. You can watch level and peak while recording, use the two play buttons to hear each sample, and read the dB comparison and a clipping-aware plain comparison sentence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a passing grade guarantee my microphone will work on every call?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A grade is a snapshot of the signal this browser captured during your check; hardware faults, app settings, and network conditions can still change later. Read the terms of use (/terms/) for the site's full warranty boundary."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

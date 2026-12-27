@@ -1,0 +1,80 @@
+{
+  "title": "Mic Test Cookies Policy",
+  "description": "How Mic Test uses cookies and browser storage, how that differs from microphone permission, and how to manage cookies in your browser.",
+  "h1": "Cookies Policy",
+  "heroText": "Mic Test runs its audio checks in your browser, and cookies are not used to capture, grade, or store your microphone recordings. This page explains what cookies do here, how browser microphone settings differ, and how to control site storage.",
+  "ctas": [
+    {
+      "label": "Run a microphone test",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-and-audio",
+      "title": "Cookies and audio checks",
+      "body": "Cookies are small text files a website can ask your browser to keep. A mic test online works on live audio from your device, which is handled by the browser rather than saved in a cookie.",
+      "items": [
+        {
+          "title": "No audio in cookies",
+          "body": "Your spoken sample, live level readings, and test grade are not written into cookies or used to track you across other websites."
+        },
+        {
+          "title": "Separate from site preferences",
+          "body": "A cookie can remember ordinary website preferences, but it cannot grant microphone access or select an input device for you."
+        }
+      ]
+    },
+    {
+      "id": "permissions-and-storage",
+      "title": "Permissions and storage",
+      "body": "Microphone permission is a browser security setting, not a cookie. You can allow or revoke it in your browser's site settings, and clearing cookies will not change that choice.",
+      "items": [
+        {
+          "title": "Device selection",
+          "body": "Choosing an input device for a test is part of the browser session; cookie controls do not add, remove, or reconnect hardware."
+        },
+        {
+          "title": "Data handling details",
+          "body": "For how audio and personal information are handled, read the [Mic Test Privacy Policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "audio-troubleshooting",
+      "title": "Audio issues are not cookie issues",
+      "body": "Deleting or blocking cookies rarely fixes a microphone problem. If you get no signal, check that the right input is selected and that microphone access is allowed.",
+      "items": [
+        {
+          "title": "Clipping and background noise",
+          "body": "Clipping comes from input that is too loud, while noise suppression or room sound can change what you hear. Neither is controlled by cookies."
+        },
+        {
+          "title": "Wireless input",
+          "body": "A Bluetooth microphone can also fail to appear or switch inputs when its connection changes; reconnect it and check the browser's input list."
+        }
+      ]
+    },
+    {
+      "id": "manage-cookies",
+      "title": "Manage or clear cookies",
+      "body": "You can block or delete cookies in your browser's privacy settings. Blocking them does not turn off your microphone, and you can still [test your microphone with Mic Test](/).",
+      "items": [
+        {
+          "title": "Questions about a stored setting",
+          "body": "Send a note through the [Mic Test contact page](/contact/) describing your browser and what you expected to happen."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Mic Test Cookies Policy",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Mic Test"
+    }
+  }
+}
