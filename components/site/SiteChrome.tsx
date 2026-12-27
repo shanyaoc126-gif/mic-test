@@ -1,5 +1,7 @@
 "use client";
 
+// Redeploy note: trigger a fresh preview build and deployment of the verified version.
+
 import { usePathname } from "next/navigation";
 import { AccountArea } from "@/components/AccountArea";
 import { SiteEvents } from "@/components/SiteEvents";
